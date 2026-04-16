@@ -13,6 +13,7 @@ members = [
     "benchmarks/execute",
     "benchmarks/prove",
     "crates/prof",
+    "crates/prover-app",
     "crates/sdk",
     "crates/cli",
     "crates/circuits/mod-builder",
